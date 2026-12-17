@@ -103,3 +103,4 @@ function pure() {
 function impure() {
     a++;
 }
+
