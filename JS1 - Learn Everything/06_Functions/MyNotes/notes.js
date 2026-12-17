@@ -133,11 +133,22 @@ abcd(function(){
 6. Higher order function 
     - hof wo function hota hai jo ki return kare ek function ya fir accept kre ek function apne parameter me
 
-funtion abc() {
-
+function abc() {
+    return function() {
+        console.log("nitiiiiiii");
+        
+    };
 }
 
+abc()();
 
+
+
+
+
+7. Pure vs Impure Function 
+- aisa function jo ki bahar ki value ko na badle wo hai pure fnc.
+- aisa function jo bahar ki value ko badal de wo hai impure fnc.
 
 
 

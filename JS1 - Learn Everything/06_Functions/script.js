@@ -89,3 +89,17 @@ function abc() {
 }
 
 abc()();
+
+
+
+// pure fnc
+let a = 12;
+function pure() {
+    console.log("heeheheh");
+    
+}
+
+// impure fnc
+function impure() {
+    a++;
+}
