@@ -112,13 +112,14 @@ abcd(1, 2, 3, 4, 5, 6);
 
 
 8. Closures and Lexical Scoping
+- closure -> ek fnc jo return kare ek aur fnc, aur return hone wala fnc hamesha youse krega parent fnc ka koi variable.
+- lexical scoping -> in code
 
-closure -> ek fnc jo return kare ek aur fnc, aur return hone wala fnc hamesha youse krega parent fnc ka koi variable.
-lexical scoping -> in code
+
+9. IIFE (Immediately Invoked Function Expressions) - in code
 
 
-9. IIFE (Immediately Invoked Function Expressions)
-
+10. Hoisting difference between declaration and expression - in code
 
 
 

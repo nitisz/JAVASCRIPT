@@ -125,3 +125,28 @@ function abcd() {
         }
     }
 }
+
+
+// IIFE
+(function() {
+    console.log("heyeeee");
+    
+})();
+
+
+// hoisting
+abcde(); // fnc banne se pahle oose use kr pa rhe hai...fnc declaration me hoisting work krti hai
+
+// fnc declaration
+function abcde() {
+    console.log("heeeeeyyyee");
+    
+}
+
+abcdef(); // yaha pr hoisting work nhi krega kyuki abcdef ek function expression hai (fnc ek varibale ke ander hai)
+
+let abcdef = function() {
+    console.log("heeeeeyyyee");
+    
+}
+
