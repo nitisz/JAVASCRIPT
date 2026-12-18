@@ -114,3 +114,14 @@ function xyz() {
         
     }
 }
+
+// lexical scoping
+function abcd() {
+    let a = 12; // a ko banaya hai abcd to a ko pure abcd fnc me acces kr skte hai
+    function defg() {
+        let b = 13; // b ko banaya hai defg to a ko pure defg fnc me acces kr skte hai
+        function ghij() {
+            let c = 14; // c ko banaya hai ghij to a ko pure ghij fnc me acces kr skte hai
+        }
+    }
+}
