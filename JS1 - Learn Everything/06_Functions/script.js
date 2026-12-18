@@ -104,3 +104,13 @@ function impure() {
     a++;
 }
 
+
+
+// closure
+function xyz() {
+    let a = 12;
+    return function() {
+        console.log(a);
+        
+    }
+}

@@ -50,8 +50,6 @@ fnc2();
 
 
 
-
-
 2. Paramters & Arguments
 
 function dance(v1) {
@@ -70,8 +68,6 @@ function add(v1, v2) {
 }
 
 add(1,6) // here 1 and 6 are arguments
-
-
 
 
 
@@ -98,8 +94,6 @@ abcd(1, 2, 3, 4, 5, 6);
 
 
 
-
-
 4. return values and early return
 - return ka mtlb jaha se aaye ho wahi daal denge
 
@@ -112,10 +106,15 @@ abcd(1, 2, 3, 4, 5, 6);
 - hof wo function hota hai jo ki return kare ek function ya fir accept kre ek function apne parameter me
 
 
-
 7. Pure vs Impure Function 
 - aisa function jo ki bahar ki value ko na badle wo hai pure fnc.
 - aisa function jo bahar ki value ko badal de wo hai impure fnc.
+
+
+8. Closures and Lexical Scoping
+
+closure -> ek fnc jo return kare ek aur fnc, aur return hone wala fnc hamesha youse krega parent fnc ka koi variable.
+
 
 
 
