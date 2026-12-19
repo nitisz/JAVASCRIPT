@@ -21,6 +21,21 @@ let sr = arr3.sort(function(a, b) { //sort me function use hota hai
 });
 
 
+let arr4 = [34, 56, 6, 77, 88];
+
+arr4.forEach(function (val) {
+
+    console.log(val);
+
+});
+
+
+//map
+let newarr2 = arr4.map(function(val){
+    return 12;
+}) // Output me new array me 12 aayega har ek index par
+
+
 
 
 
