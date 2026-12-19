@@ -21,19 +21,42 @@ let sr = arr3.sort(function(a, b) { //sort me function use hota hai
 });
 
 
+
 let arr4 = [34, 56, 6, 77, 88];
-
+// for-each
 arr4.forEach(function (val) {
-
-    console.log(val);
-
+  console.log(val);
 });
 
-
-//map
+// map
 let newarr2 = arr4.map(function(val){
     return 12;
-}) // Output me new array me 12 aayega har ek index par
+}); // Output me new array me 12 aayega har ek index par
+
+// filter
+let newarr3 = arr4.filter(function(val) {
+   if(val > 50) return true; 
+});
+
+// reduce
+let ans = arr.reduce(function(accumulator, val) {
+    return accumulator + val;
+}, 0);
+
+// find, some, every - study about it
+
+
+
+
+
+let arr5 = [1, 2, 3, 4, 5];
+// destructuring
+let [a, b] = arr; // array ki value ko bahar nikal rhe hai aur usko variable me save kr rhe hai
+
+// spread
+
+
+
 
 
 
