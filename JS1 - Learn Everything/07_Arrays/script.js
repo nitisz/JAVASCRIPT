@@ -54,7 +54,7 @@ let arr5 = [1, 2, 3, 4, 5];
 let [a, b] = arr; // array ki value ko bahar nikal rhe hai aur usko variable me save kr rhe hai
 
 // spread
-
+let arrr = [...arr]; // arr5 ki sari values uthao aur yaha par spread kr do
 
 
 

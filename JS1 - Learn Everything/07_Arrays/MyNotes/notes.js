@@ -25,7 +25,7 @@ Suppose i have to acces 3 position element - I have to use index number 2.
 4. find, some, every - study about it
 
 
-5. Destructuring, spread operator
+5. Destructuring, spread operator - in code 
 
 
 */
