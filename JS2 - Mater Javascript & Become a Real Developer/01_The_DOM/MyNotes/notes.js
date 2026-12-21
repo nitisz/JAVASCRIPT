@@ -8,6 +8,8 @@
 
 4. Attribute manipulation: getAttribute, setAttribute, removeAttribute
 
+5. Dynamic DOM manipulation: createElement, appendChild, removeChild, prepend
+
 
 
 

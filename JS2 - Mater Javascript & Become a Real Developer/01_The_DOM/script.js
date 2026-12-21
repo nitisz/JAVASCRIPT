@@ -35,7 +35,12 @@
 let a = document.querySelector("a");
 console.dir(a);
 
-a.setAttribute("href", "https://www.google.com/");
+
+a.setAttribute("href", "https://www.google.com/"); // setAttribute
+
+console.log(a.getAttribute("href")); // getAttribute
+
+a.removeAttribute("href"); // removeAttribute
 
 
 
