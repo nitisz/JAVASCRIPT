@@ -32,16 +32,27 @@
 // h1.textContent = "hello nitis kaise ho";
 
 
-let a = document.querySelector("a");
-console.dir(a);
+// let a = document.querySelector("a");
+// console.dir(a);
 
 
-a.setAttribute("href", "https://www.google.com/"); // setAttribute
+// a.setAttribute("href", "https://www.google.com/"); // setAttribute
 
-console.log(a.getAttribute("href")); // getAttribute
+// console.log(a.getAttribute("href")); // getAttribute
 
-a.removeAttribute("href"); // removeAttribute
-
-
+// a.removeAttribute("href"); // removeAttribute
 
 
+// // create element
+// // append/prepend karo jaha bhi element chahiye waha
+// let h1 = document.createElement("h1");
+// h1.textContent = "helooo ji"
+// document.querySelector("body").prepend(h1);
+// console.log(h1);
+
+
+// // class kaise lagaye
+// let h1 = document.querySelector("h1");
+// h1.classList.add("abcd"); // add class
+// h1.classList.remove("abcd"); // remove class
+// h1.classList.toggle("abcd"); // lagi hai hata do, nhi lagi to laga do

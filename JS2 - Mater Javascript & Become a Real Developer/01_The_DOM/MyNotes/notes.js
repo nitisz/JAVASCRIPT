@@ -10,7 +10,7 @@
 
 5. Dynamic DOM manipulation: createElement, appendChild, removeChild, prepend
 
-
+6. 
 
 
 
