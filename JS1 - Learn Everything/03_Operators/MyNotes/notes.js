@@ -88,36 +88,4 @@ a++                        pahle value print kro fir badhao
     12 > 13 ? console.log("true") : console.log("false");  -> false
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 */
