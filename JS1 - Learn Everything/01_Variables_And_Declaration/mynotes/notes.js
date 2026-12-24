@@ -14,12 +14,10 @@ const a = 12;
 
 
 
-
 2. Declaration and Initialization:
 
 var a; // declare krna
 var a = 12; // declare and initializ, initialize ka mtlb phli value dena
-
 
 
 
@@ -38,9 +36,7 @@ const a = 3.14;
 
 
 
-
 4. Scope (global, block,  functional):
-
 
 
 
@@ -56,9 +52,7 @@ b = 78; // reassign - allowed
 
 
 
-
 6. Temporal Dead Zone -> utna area jitne me js ko pta to hai ki variable exist krta hai pr wo aapko value nhi de skta
-
 
 
 
@@ -70,10 +64,6 @@ aur mera manna hai ki hoisting var, let aur const tino me hota hai - aur ye cont
 var -> hoist - undefined
 let -> hoist - reference error
 const -> hoist - reference error
-
-
-
-
 
 
 */
