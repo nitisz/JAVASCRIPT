@@ -20,8 +20,6 @@ ab hum function ko call krke jab chahe aur jitni baar chahe oose run kr skte hai
 dance(); -> function ko aise call krte hai.
 
 
-
-
 1. Way to create function
 
 1. function declaration
@@ -70,7 +68,6 @@ function add(v1, v2) {
 add(1,6) // here 1 and 6 are arguments
 
 
-
 3. Default , rest and spread parameters
 
 1. default paramter
@@ -80,6 +77,7 @@ function add(v1 = 0, v2 = 0){
 }
 
 add(); // 0
+
 
 
 2. rest parameter 
@@ -120,17 +118,6 @@ abcd(1, 2, 3, 4, 5, 6);
 
 
 10. Hoisting difference between declaration and expression - in code
-
-
-
-
-
-
-
-
-
-
-
 
 
 */
