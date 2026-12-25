@@ -14,9 +14,11 @@ Suppose i have to acces 3 position element - I have to use index number 2.
 
 
 3. map, filter and reduce
-* map - ye sirf tab use krna hai jab apko ek naya array banana hai pichhle array ke data ke basis par.
+* map - ye sirf tab use krna hai jab apko ek naya array banana hai pichhle array ke 
+        data ke basis par.
       - map dikhte hi sath me ek blank array bna liya kro
-      - map kab use krna hai - jab bhi aapko aisa case dikh jaye jaha par ek array se naya array banega aur wo naya array kuch value ko rakhega.
+      - map kab use krna hai - jab bhi aapko aisa case dikh jaye jaha par ek array 
+        se naya array banega aur wo naya array kuch value ko rakhega.
 
 * filter - in code
 * reduce - in code
