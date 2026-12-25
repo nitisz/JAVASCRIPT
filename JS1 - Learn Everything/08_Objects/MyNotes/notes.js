@@ -31,9 +31,4 @@ let obj = {
 7. Optional chaining, computed properties 
 
 
-
-
-
-
-
 */
