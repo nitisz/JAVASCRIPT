@@ -12,7 +12,6 @@ kaha se jana hai, kab rukna hai, kaise jana hai
 - while
 
 
-
 1. for loop
 
 Syntax:
@@ -46,14 +45,11 @@ while(i < 33 ) {
     console.log(i);
     i++
 }
-
-
-
+    
 
 3. do while loop
 
 Syntax:
-
 do {
 
 } 
@@ -73,7 +69,6 @@ while(i < 20)
 - yaha pr while ka condition galat hone pr bhi loop at least ek baar chalega
 
 
-
 4. break - break loop ko stop krne ke liye use hota hai...see in code
 
 e.g:
@@ -84,8 +79,7 @@ for(let i = 1; i <= 100; i++) {
     }
     
 }
-
-
+    
 
 5. continue - continue iteration ko skip krne ke liye use hota hai...see in code
 
@@ -97,9 +91,6 @@ for(let i = 1; i <= 100; i++) {
     }
     
 }
-
-
-
 
 
 */
