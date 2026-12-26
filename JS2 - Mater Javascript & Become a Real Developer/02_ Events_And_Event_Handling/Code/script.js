@@ -44,3 +44,27 @@
 //         console.log(evt.data);
 //     }    
 // });
+
+// // change
+// let sel = document.querySelector("select");
+// let device = document.querySelector("#device")
+
+// sel.addEventListener("change", function(det){
+//     console.log(det.target.value);
+    
+// })
+
+// sel.addEventListener("change", function(){
+//     device.textContent = "Device Selected";
+    
+// })
+
+// sel.addEventListener("change", function(dets){
+//     device.textContent = `${dets.target.value} Device Selected`;
+    
+// })
+
+
+
+
+

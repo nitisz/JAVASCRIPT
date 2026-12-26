@@ -8,6 +8,12 @@
 1. Event Binding: addEventListener, removeEventListener - in code
 
 2. Common events: click, input, change, submitt, mouseover, keyup...
+   
+   click - in code
+   input - in code
+   change - change event tab chalta hai jab aapka koi input, select ya textarea
+            me koi change ho jaye
+
 
 
 
