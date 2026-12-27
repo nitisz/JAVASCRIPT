@@ -81,7 +81,9 @@
     
 // });
 
-// // project - creating card
+
+
+// // project - creating card - Learning submit
 // let form = document.querySelector("form");
 // let inputs = document.querySelectorAll("input");
 // let main = document.querySelector("#main");
@@ -126,7 +128,16 @@
 
 
 
+// // mouseover and mouseout
+// let abc = document.querySelector("#abc");
 
+// abc.addEventListener("mouseover", function(){
+//     abc.style.backgroundColor = "yellow";
+// });
+
+// abc.addEventListener("mouseout", function(){
+//     abc.style.backgroundColor = "red";
+// });
 
 
 
