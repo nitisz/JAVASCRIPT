@@ -13,7 +13,8 @@
    input - in code
    change - change event tab chalta hai jab aapka koi input, select ya textarea
             me koi change ho jaye
-
+   submit - in code
+   
 
 
 
