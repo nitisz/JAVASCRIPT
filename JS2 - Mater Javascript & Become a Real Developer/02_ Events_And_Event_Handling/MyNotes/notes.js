@@ -17,8 +17,13 @@
 
 3. Event Object: target, type, preventDefault
 
+4. Event bubbling and capturing 
+      
+      * event bubbling - jispe event aayega agar uspr listener nhi hua to humara event uske 
+                         parent par listener dhudhega, aur aisa krte krte upar ki taraf move krega
 
-
+                       
+                        
 
 
 */
