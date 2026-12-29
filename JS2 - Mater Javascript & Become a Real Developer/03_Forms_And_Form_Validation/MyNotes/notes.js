@@ -2,6 +2,8 @@
 
 1. Reading values from input, textarea, select
 
+    
+
 2. Prevent default submission
 
 3. Inline and JS-based validation
