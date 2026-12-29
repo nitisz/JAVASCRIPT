@@ -23,7 +23,14 @@
                          parent par listener dhudhega, aur aisa krte krte upar ki taraf move krega
 
                        
-                        
+      jab bhi aap click karte ho ya koi bhi event raise karte ho, to aapka jo event flow do phases me chalta hai.
+     
+      phase 1: event top level element se neeche ki taraf aayega
+      phase 2: event raised element se parent ki taraf jayega
+      
+      aur pahle phase 1 hoti hai.
 
+      humesha phase 1 hi pahle chalti par vo by default off rhti hai, agr hum oose on krde to pahle 
+      phase ka answer milega.
 
 */
