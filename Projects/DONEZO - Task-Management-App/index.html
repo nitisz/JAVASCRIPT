@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DONEZO - Task-Management-App</title>
+    <!-- css -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container"> 
+        
+        <!-- sidebar -->
+        <aside class="sidebar">
+            <h1>DONEZO</h1>
+            <nav class="navigation">
+                <h4>MENU</h4>
+                <a href="#">Dashboard</a>
+                <a href="#">My Tasks</a>
+                <a href="#">Calendar</a>
+                <a href="#">Completed</a>
+            </nav>
+            <div class="sidebar-bottom">
+                <a href="#">Settings</a>
+                <a href="#">Help & Support</a>
+            </div>
+        </aside>
+        
+        <!-- main -->
+        <main class="main-content">
+            <header class="header">
+
+                <div>
+                    <h1>My Dashboard</h1>
+                    <p>Manage your tasks and stay productive.</p>
+                </div>
+
+                <div class="user-profile">
+                    <span>Welcome back!</span>
+                    <div class="user-avatar">N</div>
+                </div>
+
+            </header>
+
+            <section class="dashboard-content">
+                <h2>Overview</h2>
+                
+                <div class="overview-cards">
+                    <div class="overview-card">
+                        <h3>Total Tasks</h3>
+                        <h2>12</h2>
+                    </div>
+                    <div class="overview-card">
+                        <h3>Completed Tasks</h3>
+                        <h2>8</h2>
+                    </div>
+                    <div class="overview-card">
+                        <h3>Pending Tasks</h3>
+                        <h2>4</h2>
+                    </div>
+                </div>
+
+
+                <div class="recent-tasks">
+                    <h2>Recent Tasks</h2>
+                    
+                    <div class="task-list">
+                        <div class="task-item">
+                            <h3>Completed DSA</h3>
+                            <p>Practice recursion problem</p>
+                            <span>Pending</span>
+                       </div>
+                        <div class="task-item">
+                            <h3>Build React Project</h3>
+                            <p>Complete the dashboard UI</p>
+                            <span>In Progress</span>
+                       </div>
+                        <div class="task-item">
+                            <h3>Revise Java Concepts</h3>
+                            <p>Study OOP and Collections</p>
+                            <span>Completed</span>
+                        </div> 
+                    </div> 
+                </div> 
+
+                <div class="add-task-section">
+                    <h2>Add New Task</h2>
+                    <input type="text" placeholder="Enter task title">
+                    <button>Add Task</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- js -->
+    <script src="script.js"></script>
+</body>
+</html>
