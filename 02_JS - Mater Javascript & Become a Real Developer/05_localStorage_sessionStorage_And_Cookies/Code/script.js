@@ -26,3 +26,13 @@ sessionStorage.setItem("name", "nitisha")
 
 // cookies mein jo bhi data store karoge wo data page reload par automatically server par jayega
    
+let c = document.cookie = "email=nitish@gmail.com"; // save cookie like this
+
+
+// JSON
+localStorage.setItem("friend", JSON.stringify(["deepak", "ankit", "satyam"])); 
+
+// JSON.stringify - string banane ke liye use hota hai, jaise yaha par ek array ko string bnakar 
+//                  store kar rhe hai, kyuki localstorage me array ya object ko directly store 
+//                  nhi kar skte.
+// JSON.parse - string se uske natural form me lane ke liye JSON.parse ka use karte hai
